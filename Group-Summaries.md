@@ -1,3 +1,5 @@
+## Week 1 Wednesday
+
 Munib - We went over Redux. we're going to practice a bit and make some small projects to get familiar with making Redux applications
 
 Dylan - We were having internet problems. We're going to be studying today and preparing for our 1 on 1s
