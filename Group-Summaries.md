@@ -12,3 +12,21 @@ Rose - Jack and I both watched some videos about Auth0. Our problem right now is
 Bryan - We are refactoring, just trying to figure out what data to display to the admins
 
 Aaron - We're still familiarizing ourselves with the code-base. 
+
+## Thursday 
+
+Muhammad - We almost have the email part done. We just have to check for a few more if-elses. We have to make a check of when it's reviewed, not when its submitted
+
+Hong - We started watching some stuff on how to set up our Docker
+
+Jack - we've been doing some research on Auth0. We are trying to figure out how to integrate this into the project. We are having trouble trying to figure out a solution for what to do if the google login is valid, but that user is not an employe
+
+Munib - we got our redux working, just having some problem getting the backend to start running. 
+
+Aaron - I just installed Lombok. I need to get this thing running and figure out where the Admin is getting the responses from
+
+Hong - Setting up some Docker compose
+
+Bryan - Our project didn't work on the backend. So we were trying to fix that so we can work on it further.
+
+Dylan - We are still trying to come up with a game plan. We are planning on creating new model that the API can call to get a single portfolio out instead of each individual component having its own.
