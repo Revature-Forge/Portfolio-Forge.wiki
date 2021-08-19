@@ -1,4 +1,5 @@
-## Week 1 Wednesday
+# Week 1 
+## Wednesday
 
 Munib - We went over Redux. we're going to practice a bit and make some small projects to get familiar with making Redux applications
 
