@@ -30,3 +30,19 @@ Hong - Setting up some Docker compose
 Bryan - Our project didn't work on the backend. So we were trying to fix that so we can work on it further.
 
 Dylan - We are still trying to come up with a game plan. We are planning on creating new model that the API can call to get a single portfolio out instead of each individual component having its own.
+
+## Friday
+
+Jack - I may need some help to set up the backend because I have been having trouble getting it to start
+
+Munib - Our group is getting close to finishing so our group should be able to make a pull request later today
+
+Bryan - We just got the backend and frontend working so now we can spend time working on our part.
+
+Muhammed - Me and javier finished our part yesterday. We have been finizaling it getting appropriate headers and bodies for the email portion
+
+Aaron - Yesterday I got it to send the reviewer's first and last name as well as submission and review calculation.
+
+Dylan - We are trying to figure out how we want to consolidate the repos. We are basically trying to figure out the code and trying to make a game plan based on what we are seeing.
+
+June - We have been making progress, though both of us have each had our share of blockers.
