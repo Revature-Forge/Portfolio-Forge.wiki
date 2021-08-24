@@ -49,7 +49,7 @@ June - We have been making progress, though both of us have each had our share o
 
 # Week 2
 
-## Day 1
+## Monday
 
 June - Finished our component - just need to figure out a way to set the person who approved the portfolio
 
@@ -65,7 +65,7 @@ Billy - We are still trying to figure out a plan of attack for reducing the numb
 
 Muhammad - I started looking at how to download the portfolio as a pdf and was looking for a partner. 
 
-## Day 2
+## Tuesday
 
 June - We finished our main part of the project. We spent a lot of yesterday finishing up and helping out where help was needed
 
