@@ -46,3 +46,36 @@ Aaron - Yesterday I got it to send the reviewer's first and last name as well as
 Dylan - We are trying to figure out how we want to consolidate the repos. We are basically trying to figure out the code and trying to make a game plan based on what we are seeing.
 
 June - We have been making progress, though both of us have each had our share of blockers.
+
+# Week 2
+
+## Day 1
+
+June - Finished our component - just need to figure out a way to set the person who approved the portfolio
+
+Javier - Over the weekend, since we had the email done, we did some testing. We found out that it works well for almost every email service except for outlook, which uses Word to display emails.
+
+Jack - So I finished the Auth0. I customized the logout button to log out an Auth0 logout. I created a custom field registration.
+
+Aaron - I wrote a function to calculate the response time, but there was an error with calculating the time in the frontend.
+
+Ling - Me and Bryan we were working on the front page for the admin. 
+
+Billy - We are still trying to figure out a plan of attack for reducing the number of calls.
+
+Muhammad - I started looking at how to download the portfolio as a pdf and was looking for a partner. 
+
+## Day 2
+
+June - We finished our main part of the project. We spent a lot of yesterday finishing up and helping out where help was needed
+
+Dylan - We have sorted out where everything goes. 
+
+Jack - Finished the Auth0 for now. There was a bug in the log out, but everyone can log in just fine. I suggest that the team working on Redux merge to help reduce conflicts later down the road.
+
+Munib - We had some trouble with Redux since Admins and Users are stored in different places when they log in. But we got that pretty much sorted out
+
+Aaron - Yesterday I finished the Average response time code and submitted a pull request. So I need to work on refactoring the code to make it fit. 
+
+Javier - After I finished the email parts, we started working on sending an email with images. There was an error with the images being sent as attachments, but Muhammad got it sorted out.
+
