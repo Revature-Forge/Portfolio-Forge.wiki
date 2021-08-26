@@ -79,3 +79,28 @@ Aaron - Yesterday I finished the Average response time code and submitted a pull
 
 Javier - After I finished the email parts, we started working on sending an email with images. There was an error with the images being sent as attachments, but Muhammad got it sorted out.
 
+## Wednesday
+
+Hong - Yesterday I spent the day doing actual portfolios. Today I will be working on panels.
+
+Munib - I was ready to do a pull request. But when I updated from origin main I noticed that I had a lot of merge conflicts so I need to sort those out before creating a pull request.
+
+Nattee - Yesterday I uploaded code to the github. I added redux query, so that if it's loading, it says its loading with a spinning icon. If there's an error it will say
+
+Aaron - I've been done with response time stuff, I spent some time refactoring service code and controller code. I posted the code so that the relevant team could handle the code
+
+Dylan - Me and billy looked at the stuff, they're pulling the information and storing it in a lot of different places. So we plan on storing the portfolio in the Redux store so that there is one call to get it
+
+Javier - We finished polishing up our code. Today we will be studying and working on ensuring the passwords for emails are secure.
+
+Ling - I'm almost finished with the backend for the Reports page. We will finish up today doing the Reports page and combining the components
+
+Jack - Finished and waiting for a review of the Auth0 and working on study guide for panels. 
+
+## Thursday
+
+Hong - reviewing for panel at 12:00, went over June's front end codes yesterday and found out she wrote the code for admin id.
+
+Javier -  I've just been reviewing for panel at 12:00 I'll work in environment variables on the project and hopefully submit a PR by the EOD
+
+Dylan - Billy is studying for panel tomorrow, i am working with Munib with adding a portfolio into the redux store. he is having some problems with the backend cause I'm pretty sure there is nothing set up to get the information yet and I'm not sure what he is even trying to pull yet. so looking into that
