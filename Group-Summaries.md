@@ -104,3 +104,5 @@ Hong - reviewing for panel at 12:00, went over June's front end codes yesterday 
 Javier -  I've just been reviewing for panel at 12:00 I'll work in environment variables on the project and hopefully submit a PR by the EOD
 
 Dylan - Billy is studying for panel tomorrow, i am working with Munib with adding a portfolio into the redux store. he is having some problems with the backend cause I'm pretty sure there is nothing set up to get the information yet and I'm not sure what he is even trying to pull yet. so looking into that
+
+Aaron - After I fixed the field injection I pushed it to the portfolio-calls branch yesterday.  Today I am preparing for my panel which is tomorrow.
