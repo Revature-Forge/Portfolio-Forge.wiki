@@ -106,3 +106,17 @@ Javier -  I've just been reviewing for panel at 12:00 I'll work in environment v
 Dylan - Billy is studying for panel tomorrow, i am working with Munib with adding a portfolio into the redux store. he is having some problems with the backend cause I'm pretty sure there is nothing set up to get the information yet and I'm not sure what he is even trying to pull yet. so looking into that
 
 Aaron - After I fixed the field injection I pushed it to the portfolio-calls branch yesterday.  Today I am preparing for my panel which is tomorrow.
+
+## Friday
+
+June - Yesterday I had my panels and I did the application for Infosys. Today I will be helping out everyone who needs help.
+
+Aaron - I will be spending the day Studying for panels
+
+Munib - Redux team needs to connect with teams who need 
+
+Javier - Yesterday was my panel. I've tried working more on it, but since I have an interview today it was back to studying.
+
+Jack - Today is my last day working on this so I want to make sure I know how this code-review stuff works.
+
+Bryan - I will be adding in June and Aaron's components today.
