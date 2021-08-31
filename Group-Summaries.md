@@ -120,3 +120,30 @@ Javier - Yesterday was my panel. I've tried working more on it, but since I have
 Jack - Today is my last day working on this so I want to make sure I know how this code-review stuff works.
 
 Bryan - I will be adding in June and Aaron's components today.
+
+# Week 3
+## Monday
+
+Hong - Last Friday I studied a lot of Tim's videos, especially the Redux code. After that I looked at Mubib and Nattee's code and couldn't understand it. I wanted to review any code changes that occured over the weekend.
+
+Aaron - Friday I submitted my response-time pull request. Then I refactored controller layer to service layer. 
+
+Javier - Submitting my pull request. I've just been working on some small details. It should be done this today this time.
+
+Dylan - Friday, Munib helped me get the full portfolio into the redux, it's just a matter of setting the value.
+
+Munib - Today I'll be working with Dylan to see what else he needs.
+
+Bryan - For the report page, I added the admin chart. I'll be working with June to add the average response time
+
+## Tuesday
+
+Aaron - I was helping Ling get the backend working with the front end
+
+Hong - I was working on Unit Testing
+
+June - I got unit testing to work in a cursory setting
+
+Billy - We need help with reducing the number of calls
+
+Bryan - The backend is working, the chart is working. I just need to get the data.
