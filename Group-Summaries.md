@@ -147,3 +147,13 @@ June - I got unit testing to work in a cursory setting
 Billy - We need help with reducing the number of calls
 
 Bryan - The backend is working, the chart is working. I just need to get the data.
+
+## Wednesday
+
+Hong - Yesterday I refactored the JUnit entirely. So anyone who needs unit testing needs to tell me so I can add it.
+
+Aaron - Yesterday I tried to help out with the admin reports page. I think we got it sorted out. I readded some code that was removed to ensure that my code works
+
+Ling - Admin page is basically finished. We just need to meet with brian 
+
+Billy - Yesterday I continued working on the axios call reduction, but I could not get it finished by end of day. It ended up being a much larger scoped project than initially anticipated.
